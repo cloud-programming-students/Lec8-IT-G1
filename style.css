@@ -13,3 +13,13 @@
     height: 10%;
     background-color: antiquewhite;
 }
+
+#headerNav{
+    text-align: center;
+}
+
+#headerNav a{
+    padding: 0 20;
+    text-decoration: none;
+    font-size: 18pt;
+}
